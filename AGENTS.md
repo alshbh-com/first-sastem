@@ -1,0 +1,2 @@
+- Keep order trash IDs and deletion timestamps in localStorage; expire them during owner-system entry because there is no database trash timestamp to schedule against.
+- Keep closed-order retention in app_settings and run cleanup on dashboard/list entry so the owner's chosen period is honored without adding a polling schedule.

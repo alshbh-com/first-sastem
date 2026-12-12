@@ -2013,10 +2013,9 @@ export type Database = {
         Args: Record<PropertyKey, never>
         Returns: undefined
       }
-      cleanup_old_closed_orders: {
-        Args: Record<PropertyKey, never>
-        Returns: undefined
-      }
+      cleanup_old_closed_orders:
+        | { Args: Record<PropertyKey, never>; Returns: undefined }
+        | { Args: { p_excluded_ids: string[] }; Returns: undefined }
       cleanup_old_diaries: {
         Args: Record<PropertyKey, never>
         Returns: undefined
